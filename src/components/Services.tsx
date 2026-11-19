@@ -3,12 +3,6 @@ export function Services() {
     <section id="services">
       <div className="wrap">
         <div className="section-head">
-          <div className="eyebrow-col">
-            <span className="eyebrow">
-              <span className="dot" />
-              How We Engage
-            </span>
-          </div>
           <div>
             <h2>Five ways we work with sponsors and their CEOs.</h2>
           </div>

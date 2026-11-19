@@ -3,12 +3,6 @@ export function Engagements() {
     <section id="work">
       <div className="wrap">
         <div className="section-head">
-          <div className="eyebrow-col">
-            <span className="eyebrow">
-              <span className="dot" />
-              Selected Engagements
-            </span>
-          </div>
           <div>
             <h2>
               Three decades of P&amp;L ownership. The results that matter most.

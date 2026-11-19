@@ -2,13 +2,6 @@ export function Hero() {
   return (
     <header className="hero">
       <div className="wrap">
-        <div className="hero-meta">
-          <span className="eyebrow">
-            <span className="dot" />
-            Advisory for PE-backed industrials
-          </span>
-        </div>
-
         <h1 className="headline">
           Operators who <em>have done it</em>, advising the leaders who must.
         </h1>

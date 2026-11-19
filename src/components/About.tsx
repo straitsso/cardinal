@@ -5,12 +5,6 @@ export function About() {
     <section className="about" id="about">
       <div className="wrap">
         <div className="section-head">
-          <div className="eyebrow-col">
-            <span className="eyebrow">
-              <span className="dot" />
-              Founder
-            </span>
-          </div>
           <div>
             <h2>Joel Rood — 30+ years operating, now advising the operators.</h2>
           </div>

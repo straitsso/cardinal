@@ -3,12 +3,6 @@ export function Approach() {
     <section className="approach" id="approach">
       <div className="wrap">
         <div className="section-head">
-          <div className="eyebrow-col">
-            <span className="eyebrow">
-              <span className="dot" />
-              The Framework
-            </span>
-          </div>
           <div>
             <h2>
               A business framework built in the field — refined across three
