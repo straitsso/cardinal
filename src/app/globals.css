@@ -10,7 +10,7 @@
   --accent: #b3232a;
   --accent-ink: #ffffff;
 
-  --serif: var(--font-serif), "Times New Roman", serif;
+  --serif: "Sentient", "Times New Roman", serif;
   --sans: var(--font-sans), system-ui, -apple-system, sans-serif;
   --mono: var(--font-mono), ui-monospace, monospace;
 }
