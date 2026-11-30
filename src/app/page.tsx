@@ -14,8 +14,8 @@ export default function Home() {
       <Nav />
       <Hero />
       <Proof />
-      <Approach />
       <About />
+      <Approach />
       <Engagements />
       <Services />
       <Contact />
