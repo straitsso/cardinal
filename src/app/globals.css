@@ -202,11 +202,11 @@ p {
 
 .headline {
   max-width: 15ch;
-  font-weight: 450;
+  font-weight: 425;
 }
 .headline em {
   font-style: italic;
-  font-weight: 450;
+  font-weight: 425;
   color: var(--accent);
 }
 
